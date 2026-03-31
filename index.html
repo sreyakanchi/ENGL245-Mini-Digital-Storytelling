@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Routine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loop-1">
+    <canvas id="particles"></canvas>
+    
+    <div class="progress">Loop <span id="loop-counter">1</span> / 3</div>
+
+    <div class="container">
+        <div class="content">
+            <h1>The Routine</h1>
+            
+            <div class="instruction-hint" id="instruction-hint">
+                Click each moment to explore the day
+            </div>
+            
+            <div class="moments" id="moments-container">
+                <!-- Moments will be populated by JavaScript -->
+            </div>
+
+            <button class="action-button" id="action-button">Begin Again</button>
+
+            <div class="breakthrough-content">
+                <div class="breakthrough-icon">☀️</div>
+                <div class="breakthrough-text">
+                    The routine was never the problem.<br>
+                    The autopilot was.<br><br>
+                    You're awake now.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
